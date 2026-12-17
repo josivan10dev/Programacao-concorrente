@@ -95,7 +95,7 @@ gcc trabalho.c -pthread -o trabalho
 Ou no Windows, usando o terminal do PowerShell:
 
 ```powershell
-./trabalhoSO.exe
+./trabalho.exe
 ```
 
 ## Observações sobre o funcionamento
